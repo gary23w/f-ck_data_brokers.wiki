@@ -1,1 +1,1 @@
-<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/916f7cc9-aadd-4a16-af61-db754efee63e" />
+![F\*CK DATA BROKERS](https://raw.githubusercontent.com/wiki/gary23w/f-ck_data_brokers/assets/fdb-footer.webp)
