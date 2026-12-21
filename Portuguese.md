@@ -28,6 +28,8 @@ Estes comandos apenas mostram o texto. O primeiro permite opor-se ao marketing d
 
 Execute `python fuck_data_brokers.py setup`, indique o seu nome e endereço electrónico e escolha **Macao**. Execute `python fuck_data_brokers.py find` para consultar as fontes. A lista está limitada a empresas com cobertura local documentada. Confirme que existe um motivo para procurar os seus dados em cada uma.
 
+Em Macau há três vias por correio electrónico, três por formulário e duas opções de atendimento directo. Consulte as [fontes de cada serviço](https://github.com/gary23w/f-ck_data_brokers/blob/main/docs/regional-coverage.md). Para ver as instruções da Vpon, execute `python fuck_data_brokers.py find Vpon`. As opções de atendimento directo ficam fora da fila de envio. Se usou `business on` numa versão que não guardava a lista de empresas, reveja a lista antes de voltar a activar a opção.
+
 * Para a [Lusha](https://www.lusha.com/privacy-center/request-removal/), `python fuck_data_brokers.py letters --match "Lusha Systems, Inc"` prepara um rascunho em chinês e inglês. Para escrever em português, use `optout mo --lang pt --kind profile` e reveja o texto antes de o enviar.
 * Para a [AroundDeal](https://www.arounddeal.com/remove-profile), `python fuck_data_brokers.py forms --match AroundDeal` prepara uma ficha local. A empresa pode pedir ligações para perfis profissionais. Decida se pretende fornecer os dados. Só o próprio envia o formulário.
 
