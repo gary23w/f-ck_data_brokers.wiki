@@ -1,0 +1,50 @@
+# 如何拒絕直接促銷、停止行銷及移除個人資料
+
+[简体中文](https://github.com/gary23w/f-ck_data_brokers/wiki/Chinese-Simplified) · [English](https://github.com/gary23w/f-ck_data_brokers/blob/main/docs/regional-opt-outs.md) · [Português](https://github.com/gary23w/f-ck_data_brokers/wiki/Portuguese) · [其他語言](https://github.com/gary23w/f-ck_data_brokers/wiki/Language-guides)
+
+先從你收到的推銷訊息或找到的個人檔案著手。記下公司名稱、來源和日期。請勿在公開討論區貼出個人資料、驗證碼、專屬連結或未遮蓋的截圖。
+
+## 只需要一封信
+
+[下載離線工具及 69 份範本](https://raw.githubusercontent.com/wiki/gary23w/f-ck_data_brokers/guides/regional-opt-outs.zip)。解壓縮後，以瀏覽器開啟 **Start here.html**。不需要安裝 Python 或登入帳戶。
+
+1. 在右上角選擇 **繁體中文**，再分別選擇適用地區及信件語言。介面語言不會改變適用地區。若你住在海外，請按實際情況選擇。無法確定適用法律時可使用通用範本。
+2. 只想拒收推銷，可以選擇停止行銷並保留帳戶。若想移除職業檔案，請對方分別確認公開網頁和客戶可查詢的資料庫如何處理。
+3. 複製主旨和內文，用對方已有且核對所需的最少資料替換方括號內的提示。先核實官方聯絡方式，再自行提交。離線工具不會代寄。開啟外部連結才會連線到相關網站。
+
+**簡短範例**
+
+> 請停止使用我的個人資料作直接促銷或行銷，也請停止為此向其他機構提供我的資料。請以貴機構已有的 [工作電郵地址或個人檔案連結] 查找相關紀錄。請保留我的帳戶並回覆處理結果。
+
+## 選擇適用的範本
+
+| 地區 | 列印空白範本 | 可查閱的資料 |
+| --- | --- | --- |
+| 香港 | `python fuck_data_brokers.py optout hk` | [私隱專員公署的拒收直接促銷通知範本](https://www.pcpd.org.hk/tc_chi/news_events/media_statements/files/opt_out_c.pdf)。英文信可加 `--lang en`。 |
+| 澳門 | `python fuck_data_brokers.py optout mo` | [第 8/2005 號法律](https://images.bo.dsaj.gov.mo/bo/i/2005/34/LEI-8-2005.pdf)及[個人資料保護局](https://www.dspdp.gov.mo/en/complaints.html)。葡文信可加 `--lang pt`。 |
+| 臺灣 | `python fuck_data_brokers.py optout tw` | [個人資料保護法](https://law.pdpc.gov.tw/LawContent.aspx?id=FL010627&media=print)第 20 條規範行銷。涉及刪除的申請另請參閱第 11、13 條。 |
+| 其他或未確定 | `python fuck_data_brokers.py optout general --lang zh-Hant` | 依收件機構的隱私政策提出要求。 |
+
+在命令後加 `--kind removal` 可同時提出符合條件時刪除資料的要求。加 `--kind verify` 可詢問其他核實身分的方法。請勿以一般電子郵件傳送身分證件影本或一次性驗證碼。這些命令只會顯示文字。
+
+## 在電腦上管理進度
+
+[下載主分支原始碼](https://github.com/gary23w/f-ck_data_brokers/archive/refs/heads/main.zip)，解壓縮後在 `fuck_data_brokers.py` 所在的資料夾開啟終端機。需要 Python 3.8 或更新版本。系統使用 `python3` 時，請替換下列命令開頭的 `python`。
+
+```
+python fuck_data_brokers.py setup
+python fuck_data_brokers.py find
+```
+
+輸入自己的姓名和電郵地址。選填的地址欄位可以留空。依居住地選擇 **Hong Kong**、**Macao**、**Taiwan** 或 **Mainland China**，也可輸入 `香港`、`澳門`、`臺灣` 或 `中國大陸`。以前使用 **Anywhere else** 的人請重新設定並檢查已下載的舊草稿。居住在其他地區的人請保留實際居住地。
+
+以上四個地區只會列出有公開資料證明當地業務範圍的經紀商。`find` 顯示資料來源、核對日期和移除頁面。即使經紀商在當地提供服務，也未必持有你的資料。預設不會向出售工作聯絡資料的公司提出要求。只選你有理由相信持有你資料的公司。
+
+* **[Lusha](https://www.lusha.com/data/)** 可用 `python fuck_data_brokers.py letters --match "Lusha Systems, Inc"` 準備中英文草稿。在本機寄件頁核對收件人和內容後自行寄出。另有[官方移除頁](https://www.lusha.com/privacy-center/request-removal/)。
+* **[AroundDeal](https://www.arounddeal.com/blog/unlocking-sales-and-marketing-success-in-the-asia-pacific-region)** 可用 `python fuck_data_brokers.py forms --match AroundDeal` 查看本機表單頁。[官方表單](https://www.arounddeal.com/remove-profile)可能要求工作電郵、公司及個人檔案連結。若欠缺資料，請先詢問其他核實方式，毋須為了移除資料而建立公開檔案。請自行決定是否提交。
+
+只選一家公司時，請保持 `business` 關閉。開啟後，日後的排程也可以為所有符合條件的工作聯絡資料經紀商準備要求。自行寄出或提交後，執行 `python fuck_data_brokers.py sent REF`，把 `REF` 換成草稿編號。以 `python fuck_data_brokers.py status` 查看進度。
+
+保留回條，分開記錄停止行銷、隱藏檔案和刪除資料的結果。工具設定的 30 天提醒只供跟進。各地法定期限及適用條件有別。
+
+這些範本供個人參考，未經當地律師或獨立譯者審核。歡迎在[專案討論區](https://github.com/gary23w/f-ck_data_brokers/issues)提供公開來源、失效連結或翻譯建議，請勿附上個人資料。

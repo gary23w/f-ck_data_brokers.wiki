@@ -1,0 +1,28 @@
+# Choose a language guide
+
+🌐 **[Language guides](https://github.com/gary23w/f-ck_data_brokers/wiki/Language-guides)**　[English](https://github.com/gary23w/f-ck_data_brokers#use-it-without-ai) · [简体中文](https://github.com/gary23w/f-ck_data_brokers/wiki/Chinese-Simplified) · [繁體中文](https://github.com/gary23w/f-ck_data_brokers/wiki/Chinese-Traditional) · [Português](https://github.com/gary23w/f-ck_data_brokers/wiki/Portuguese) · [Español](https://github.com/gary23w/f-ck_data_brokers/wiki/Spanish) · [Français](https://github.com/gary23w/f-ck_data_brokers/wiki/French)
+
+Use the language you read most comfortably. Choose your actual place of residence in setup. Someone in Québec who reads Chinese should still choose Québec.
+
+| Guide | What you can do |
+| --- | --- |
+| [English](https://github.com/gary23w/f-ck_data_brokers#use-it-without-ai) | Set up the tool and [check your location](https://github.com/gary23w/f-ck_data_brokers#where-it-works). |
+| [简体中文](https://github.com/gary23w/f-ck_data_brokers/wiki/Chinese-Simplified) | 下载离线工具、查看覆盖依据、拒绝营销或移除职业档案。 |
+| [繁體中文](https://github.com/gary23w/f-ck_data_brokers/wiki/Chinese-Traditional) | 選擇香港、澳門、臺灣或通用範本，核對收件人並跟進申請。 |
+| [Português](https://github.com/gary23w/f-ck_data_brokers/wiki/Portuguese) | Preparar um pedido para Macau ou escolher um texto geral em português. |
+| [Español](https://github.com/gary23w/f-ck_data_brokers/wiki/Spanish) | Buscar una empresa y preparar una solicitud sin enviar nada. |
+| [Français](https://github.com/gary23w/f-ck_data_brokers/wiki/French) | Vérifier le courtier et préparer une demande de retrait. |
+
+## Write one request offline
+
+[Download the ZIP](https://raw.githubusercontent.com/wiki/gary23w/f-ck_data_brokers/guides/regional-opt-outs.zip), extract it and open **Start here.html** in a browser. It includes 69 text variants, a guide and an offline page in English, Simplified Chinese, Traditional Chinese and Portuguese. No account or Python installation is needed. The page sends nothing. The links to providers and regulators open external sites.
+
+## Check coverage before you share information
+
+Mainland China, Hong Kong, Macao and Taiwan use a reviewed list of work-contact providers. Run `python fuck_data_brokers.py find` after setup to see the source and date for each route. Both start off. Choose one only if there is a reason to think it holds your record. [Read the regional instructions](https://github.com/gary23w/f-ck_data_brokers/blob/main/docs/regional-opt-outs.md).
+
+For other locations, the standard list may include companies whose local coverage is unknown. Verify each one before you share a name or address. Use a general request if you are unsure which law applies. A guide in your language does not change the recipient list or translate the whole command-line program.
+
+## Help someone in another country
+
+[Suggest a translation or local provider](https://github.com/gary23w/f-ck_data_brokers/issues). Include a public source for the region served, an official route for removal and the date you checked. Use made-up examples. Keep personal details, profile links, screenshots with names and verification codes out of public discussions.

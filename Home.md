@@ -1,3 +1,5 @@
+🌐 **[Language guides](https://github.com/gary23w/f-ck_data_brokers/wiki/Language-guides)**　[English](https://github.com/gary23w/f-ck_data_brokers#use-it-without-ai) · [简体中文](https://github.com/gary23w/f-ck_data_brokers/wiki/Chinese-Simplified) · [繁體中文](https://github.com/gary23w/f-ck_data_brokers/wiki/Chinese-Traditional) · [Português](https://github.com/gary23w/f-ck_data_brokers/wiki/Portuguese) · [Español](https://github.com/gary23w/f-ck_data_brokers/wiki/Spanish) · [Français](https://github.com/gary23w/f-ck_data_brokers/wiki/French)
+
 # Run it through a harness
 
 **We strongly recommend running this tool through a harness:** an AI assistant or language-model agent that runs the commands or calls the MCP tools for you. That is where it works best. [Use it with your AI](https://github.com/gary23w/f-ck_data_brokers#use-it-with-your-ai) in the README shows how to set it up. You can still [use it without AI](https://github.com/gary23w/f-ck_data_brokers#use-it-without-ai).
