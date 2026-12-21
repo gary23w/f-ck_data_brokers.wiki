@@ -40,21 +40,24 @@ python fuck_data_brokers.py find
 
 以上四個地區只會列出有公開資料證明當地業務範圍的經紀商。`find` 顯示資料來源、核對日期和移除頁面。即使經紀商在當地提供服務，也未必持有你的資料。預設不會向出售工作聯絡資料的公司提出要求。只選你有理由相信持有你資料的公司。
 
-[查閱各地的涵蓋範圍及申請途徑](https://github.com/gary23w/f-ck_data_brokers/blob/main/docs/regional-coverage.md)。自助項目只提供操作指引，不會加入寄件佇列。
+[查閱各地的涵蓋範圍及申請途徑](https://github.com/gary23w/f-ck_data_brokers/blob/main/docs/regional-coverage.md)。執行 `python fuck_data_brokers.py find` 即可查看當地服務和指令。先前要自行辦理的 16 項服務都要逐一選擇。電郵草稿會加入寄件佇列，請在下一次排程寄件前核對。
 
-| 居住地 | 電郵草稿 | 表單指引 | 自助辦理 |
+| 居住地 | 電郵草稿 | 表單指引 | 瀏覽器或電話操作 |
 | --- | ---: | ---: | ---: |
-| 中國大陸 | 7 | 4 | 11 |
-| 香港 | 3 | 5 | 3 |
-| 澳門 | 3 | 3 | 2 |
-| 臺灣 | 3 | 4 | 5 |
+| 中國大陸 | 12 | 9 | 1 |
+| 香港 | 4 | 6 | 1 |
+| 澳門 | 3 | 4 | 1 |
+| 臺灣 | 5 | 5 | 2 |
 
-香港用戶如想退出鄧白氏的行銷名單，可以執行 `python fuck_data_brokers.py forms --match 鄧白氏`，然後依照香港私隱政策頁的指示辦理。香港、澳門及臺灣用戶可以執行 `python fuck_data_brokers.py find Vpon`，查看裝置的廣告設定。
+* 在香港，可執行 `python fuck_data_brokers.py forms --match 鄧白氏` 申請退出行銷名單。在臺灣，可執行 `python fuck_data_brokers.py letters --match 鄧白氏`，依照[臺灣隱私權聲明](https://www.dnb.com.tw/Privacy-Policy)申請移除個人商業聯繫資料。
+* 如需覆核本人號碼，香港用戶可執行 `python fuck_data_brokers.py letters --match HKJunkCall --my-number`，臺灣用戶可執行 `python fuck_data_brokers.py letters --match Whoscall --my-number`。按提示輸入本人的 +852 或 +886 號碼。草稿和本機申請紀錄會保留該號碼。請勿輸入驗證碼或以電郵傳送證件。
+* 香港、澳門及臺灣用戶可以執行 `python fuck_data_brokers.py control Vpon`。臺灣也可使用 `control Bridgewell`。開啟連結可能會變更預設瀏覽器的 Cookie，請在使用該服務的瀏覽器中確認結果。
+* 四地皆可使用 `python fuck_data_brokers.py forms --match InfobelPRO` 準備表單。請先核對公開連結和證明要求，再決定是否自行提交。
 
 * **[Lusha](https://www.lusha.com/data/)** 可用 `python fuck_data_brokers.py letters --match "Lusha Systems, Inc"` 準備中英文草稿。在本機寄件頁核對收件人和內容後自行寄出。另有[官方移除頁](https://www.lusha.com/privacy-center/request-removal/)。
 * **[AroundDeal](https://www.arounddeal.com/blog/unlocking-sales-and-marketing-success-in-the-asia-pacific-region)** 可用 `python fuck_data_brokers.py forms --match AroundDeal` 查看本機表單頁。[官方表單](https://www.arounddeal.com/remove-profile)可能要求工作電郵、公司及個人檔案連結。若欠缺資料，請先詢問其他核實方式，毋須為了移除資料而建立公開檔案。請自行決定是否提交。
 
-只選一家公司時，請保持 `business` 關閉。執行 `business on` 後，排程只會使用當次啟用的工作聯絡資料經紀商名單。舊版本未儲存名單的用戶，請重新核對並啟用。企業資料查詢平台及中國大陸、香港的鄧白氏需要逐一指定全名。臺灣用戶請參閱[鄧白氏臺灣隱私權聲明](https://www.dnb.com.tw/Privacy-Policy)中的「合作廠商行銷」，透過文末的聯繫方式自行申請移除個人聯絡資料。自行寄出或提交後，執行 `python fuck_data_brokers.py sent REF`，把 `REF` 換成草稿編號。以 `python fuck_data_brokers.py status` 查看進度。
+只選一家公司時，請保持 `business` 關閉。執行 `business on` 後，排程只會使用當次啟用的工作聯絡資料經紀商名單。舊版本未儲存名單的用戶，請重新核對並啟用。自行寄出或提交後，執行 `python fuck_data_brokers.py sent REF`，把 `REF` 換成草稿編號。以 `python fuck_data_brokers.py status` 查看進度。
 
 保留回條，分開記錄停止行銷、隱藏檔案和刪除資料的結果。工具設定的 30 天提醒只供跟進。各地法定期限及適用條件有別。
 

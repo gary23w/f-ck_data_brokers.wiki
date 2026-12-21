@@ -28,21 +28,27 @@ python fuck_data_brokers.py find
 
 这四个地区只显示有公开覆盖依据的数据经纪商。`find` 会列出依据、核查日期和移除入口。地区覆盖并不能证明对方有你的信息。默认不联系销售工作联系方式的公司。请先看[各地区的覆盖依据和申请入口](https://github.com/gary23w/f-ck_data_brokers/blob/main/docs/regional-coverage.md)，再决定联系哪一家。
 
-| 居住地 | 邮件草稿 | 表单指引 | 自助办理 |
+| 居住地 | 邮件草稿 | 表单指引 | 浏览器或电话操作 |
 | --- | ---: | ---: | ---: |
-| 中国大陆 | 7 | 4 | 11 |
-| 香港 | 3 | 5 | 3 |
-| 澳门 | 3 | 3 | 2 |
-| 台湾 | 3 | 4 | 5 |
+| 中国大陆 | 12 | 9 | 1 |
+| 香港 | 4 | 6 | 1 |
+| 澳门 | 3 | 4 | 1 |
+| 台湾 | 5 | 5 | 2 |
 
-在中国大陆，如果启信宝展示了你的联系方式，可以运行 `python fuck_data_brokers.py letters --match 启信宝`。如需在企查查隐藏个人联系方式，运行 `python fuck_data_brokers.py find 企查查` 查看官方入口。自助办理的项目不会加入发送队列。
+运行 `python fuck_data_brokers.py find` 查看本地服务、依据和可用命令。之前需要自助办理的 16 项服务都要单独指定。邮件草稿会进入发送队列，定时发送任务也可能发出，请及时核对。
+
+* 在中国大陆，如无法在企查查自行核验企业身份，可用 `python fuck_data_brokers.py letters --match 企查查` 请客服移除本人的联系方式。天眼查也可以通过客服申请。请勿要求修改企业登记。
+* 如应用使用极光、友盟+ 或 TalkingData，可指定该服务发信撤回授权。核验设备时，只在官方安全页面输入设备标识符。
+* 运行 `python fuck_data_brokers.py forms --match 水滴信用` 获取本地表单指引和申请文字。百度号码、电话邦、腾讯手机管家的错误标记也可这样处理。请自行核验和提交。运行 `python fuck_data_brokers.py control 360` 查看如何用被标记的号码致电。
+* 香港用户可运行 `python fuck_data_brokers.py letters --match HKJunkCall --my-number`，台湾用户可运行 `python fuck_data_brokers.py letters --match Whoscall --my-number`。按提示输入本人的 +852 或 +886 号码。号码将保存在这次申请的草稿和本地记录中。请勿输入验证码或通过邮件发送证件。
+* 香港、澳门和台湾可运行 `python fuck_data_brokers.py control Vpon`。台湾也可用 `control Bridgewell`。链接可能改变默认浏览器的 Cookie，请在实际使用的浏览器中确认结果。
 
 | 如果你找到了 | 运行这条命令 | 下一步 |
 | --- | --- | --- |
 | [Lusha 的记录](https://www.lusha.com/data/) | `python fuck_data_brokers.py letters --match "Lusha Systems, Inc"` | 在本地发送页核对中英文草稿和收件地址。确认后自行发送。也可查阅[官方移除页](https://www.lusha.com/privacy-center/request-removal/)。 |
 | [AroundDeal 的记录](https://www.arounddeal.com/blog/unlocking-sales-and-marketing-success-in-the-asia-pacific-region) | `python fuck_data_brokers.py forms --match AroundDeal` | 查看本地表单页，核对[官方表单](https://www.arounddeal.com/remove-profile)要求的资料。由你决定是否提交。 |
 
-AroundDeal 可能要求工作邮箱、公司、个人档案和 LinkedIn 链接。缺少资料时，请先询问是否有其他验证方式。请勿为了移除资料而新建公开档案。只想联系一家时，请保持 `business` 关闭。运行 `business on` 后，自动任务只会使用本次启用的工作联系人数据商名单。旧版本未保存名单的用户需要重新核对并启用。企业信息查询平台和中国大陆、香港的邓白氏需要单独指定全名。在这两个地区，向邓白氏提出的请求仅限于退出营销名单。在台湾，请查阅[当地隐私声明](https://www.dnb.com.tw/Privacy-Policy)中的「合作廠商行銷」，按文末联系方式自行申请。
+AroundDeal 可能要求工作邮箱、公司、个人档案和 LinkedIn 链接。缺少资料时，请先询问是否有其他验证方式。请勿为了移除资料而新建公开档案。只想联系一家时，请保持 `business` 关闭。运行 `business on` 后，自动任务只会使用本次启用的工作联系人数据商名单。旧版本未保存名单的用户需要重新核对并启用。在中国大陆和香港，邓白氏申请仅限于退出营销名单。台湾用户可运行 `python fuck_data_brokers.py letters --match 鄧白氏`，根据[当地隐私声明](https://www.dnb.com.tw/Privacy-Policy)申请从商业联系数据库中移除本人的联系方式。
 
 手动发送或提交成功后，运行 `python fuck_data_brokers.py sent REF`，把 `REF` 换成草稿上的编号。保存回执，使用 `python fuck_data_brokers.py status` 查看进度。请分别记录停止营销、隐藏页面和删除数据的结果。
 
