@@ -19,6 +19,23 @@
 
 [下载项目主分支](https://github.com/gary23w/f-ck_data_brokers/archive/refs/heads/main.zip)，解压，在含有 `fuck_data_brokers.py` 的目录打开终端。需要 Python 3.8 或更高版本。系统使用 `python3` 时，请替换命令开头的 `python`。
 
+### 一次申请退出本地区的所有适用服务
+
+在主菜单按 **A**，或运行以下命令。
+
+```
+python fuck_data_brokers.py optout-all
+```
+
+1. 核对收件人名单，包括销售工作联系方式的公司。已有资料会自动沿用。首次使用时先选择实际居住地，确认办理后再填写姓名和邮箱。加上 `--preview` 可只看名单，不保存或发送。对方可能原本没有你的姓名或邮箱。若要排除某一家，请在设置后运行 `skip 名称`。
+2. 按 **S** 一次发送所列邮件并准备表单，按 **D** 只保存草稿和表单，直接回车则取消。仅在发送时才需要邮箱连接信息。之前已发出的申请不会因重试而重复发送。
+3. 只有新申请香港 HKJunkCall 或台湾 Whoscall 号码复核时，才会要求输入本人的 `+852` 或 `+886` 号码。回车可跳过这一家。号码会保存在该申请和草稿中。请勿输入验证码。
+4. 打开本地 `forms.html`，自行核验、提交表单并完成浏览器或电话操作。提交表单后才运行 `sent REF`，把 `REF` 换成该表单的编号。
+
+本次操作不启用 `business`，也不会一起发送其他回复或提醒。定时任务不会发送这批尚未发出的首封邮件。要继续发送，请再次运行 `optout-all`。
+
+### 查看依据或只选一家
+
 ```
 python fuck_data_brokers.py setup
 python fuck_data_brokers.py find
@@ -35,7 +52,7 @@ python fuck_data_brokers.py find
 | 澳门 | 3 | 4 | 1 |
 | 台湾 | 5 | 5 | 2 |
 
-运行 `python fuck_data_brokers.py find` 查看本地服务、依据和可用命令。之前需要自助办理的 16 项服务都要单独指定。邮件草稿会进入发送队列，定时发送任务也可能发出，请及时核对。
+运行 `python fuck_data_brokers.py find` 查看本地服务、依据和各自的命令。用 `letters` 单独建立的邮件草稿可能由定时任务发出，请及时核对。
 
 * 在中国大陆，如无法在企查查自行核验企业身份，可用 `python fuck_data_brokers.py letters --match 企查查` 请客服移除本人的联系方式。天眼查也可以通过客服申请。请勿要求修改企业登记。
 * 如应用使用极光、友盟+ 或 TalkingData，可指定该服务发信撤回授权。核验设备时，只在官方安全页面输入设备标识符。

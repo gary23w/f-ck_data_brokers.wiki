@@ -31,6 +31,23 @@
 
 [下載主分支原始碼](https://github.com/gary23w/f-ck_data_brokers/archive/refs/heads/main.zip)，解壓縮後在 `fuck_data_brokers.py` 所在的資料夾開啟終端機。需要 Python 3.8 或更新版本。系統使用 `python3` 時，請替換下列命令開頭的 `python`。
 
+### 一次向所在地區所有適用的服務商提出申請
+
+在主選單按 **A**，或執行以下指令。
+
+```
+python fuck_data_brokers.py optout-all
+```
+
+1. 核對收件人名單，包括出售工作聯絡資料的公司。系統會沿用已儲存的資料。首次使用時先選擇實際居住地，確認後再輸入姓名及電郵地址。加上 `--preview` 可只看名單，不會儲存或寄出。對方可能原本沒有你的姓名或電郵地址。如要排除某家公司，請在設定後執行 `skip 名稱`。
+2. 按 **S** 一次寄出所列電郵並準備表單，按 **D** 只儲存草稿和表單，直接按 Enter 則取消。只有寄件時才需要連接信箱。中斷後重試，已記錄寄出的申請不會重寄。
+3. 只有新申請香港 HKJunkCall 或臺灣 Whoscall 號碼覆核時，才會要求輸入本人的 `+852` 或 `+886` 號碼。按 Enter 可略過這一家。號碼會儲存在該申請及草稿中。請勿輸入驗證碼。
+4. 開啟本機的 `forms.html`，自行核實身分、提交表單並完成瀏覽器或電話操作。提交表單後才執行 `sent REF`，把 `REF` 換成該表單的編號。
+
+這次操作不會啟用 `business`，也不會同時寄出其他回覆或提醒。排程不會寄出這批尚未發出的首封電郵。如要繼續寄件，請再次執行 `optout-all`。
+
+### 查閱依據或只選一家
+
 ```
 python fuck_data_brokers.py setup
 python fuck_data_brokers.py find
@@ -40,7 +57,7 @@ python fuck_data_brokers.py find
 
 以上四個地區只會列出有公開資料證明當地業務範圍的經紀商。`find` 顯示資料來源、核對日期和移除頁面。即使經紀商在當地提供服務，也未必持有你的資料。預設不會向出售工作聯絡資料的公司提出要求。只選你有理由相信持有你資料的公司。
 
-[查閱各地的涵蓋範圍及申請途徑](https://github.com/gary23w/f-ck_data_brokers/blob/main/docs/regional-coverage.md)。執行 `python fuck_data_brokers.py find` 即可查看當地服務和指令。先前要自行辦理的 16 項服務都要逐一選擇。電郵草稿會加入寄件佇列，請在下一次排程寄件前核對。
+[查閱各地的涵蓋範圍及申請途徑](https://github.com/gary23w/f-ck_data_brokers/blob/main/docs/regional-coverage.md)。執行 `python fuck_data_brokers.py find` 即可查看當地服務和指令。用 `letters` 個別建立的電郵草稿可能由排程寄出，請及早核對。
 
 | 居住地 | 電郵草稿 | 表單指引 | 瀏覽器或電話操作 |
 | --- | ---: | ---: | ---: |

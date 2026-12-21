@@ -26,6 +26,16 @@ Estes comandos apenas mostram o texto. O primeiro permite opor-se ao marketing d
 
 ## Acompanhar os pedidos em Macau
 
+Escolha **A** no menu inicial ou execute `python fuck_data_brokers.py optout-all` na pasta do [projecto extraído](https://github.com/gary23w/f-ck_data_brokers/archive/refs/heads/main.zip). O programa usa o perfil guardado. Na primeira utilização, escolha **Macao** se reside em Macau. Só precisa de indicar o nome e o endereço electrónico se decidir avançar. Em Macau não é preciso fornecer o telefone ao programa.
+
+* Confira os destinatários. Uma empresa pode ficar a conhecer o seu nome e endereço electrónico pela primeira vez. Com `optout-all --preview`, pode consultar a lista sem guardar nem enviar. Use `skip NOME` após a configuração para excluir uma empresa.
+* Prima **S** para enviar os pedidos por correio electrónico e preparar os formulários, **D** para guardar apenas rascunhos e formulários ou **Enter** para cancelar. Só o envio requer acesso à caixa de correio.
+* Abra o ficheiro local `forms.html`. Conclua a verificação e submeta cada formulário no sítio da empresa. O controlo do navegador também exige a sua intervenção.
+
+A opção é válida para esta operação. A configuração `business` mantém-se. Os envios agendados deixam estes rascunhos em espera. Pode repetir o comando para retomar um envio interrompido sem repetir os pedidos já registados como enviados.
+
+### Consultar as fontes ou escolher uma empresa
+
 Execute `python fuck_data_brokers.py setup`, indique o seu nome e endereço electrónico e escolha **Macao**. Execute `python fuck_data_brokers.py find` para consultar as fontes. A lista está limitada a empresas com cobertura local documentada. Confirme que existe um motivo para procurar os seus dados em cada uma.
 
 Em Macau há três vias por correio electrónico, quatro por formulário e um controlo no navegador. Consulte as [fontes de cada serviço](https://github.com/gary23w/f-ck_data_brokers/blob/main/docs/regional-coverage.md). Use `python fuck_data_brokers.py forms --match InfobelPRO` para preparar o pedido e confirme os requisitos de identificação antes de o submeter. O comando `python fuck_data_brokers.py control Vpon` abre o controlo de cookies no navegador predefinido. A abertura da ligação pode alterar as preferências nesse navegador. Confirme o resultado no próprio serviço. Para usar outro navegador, copie a ligação indicada por `find Vpon`.
