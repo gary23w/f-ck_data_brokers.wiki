@@ -61,10 +61,12 @@ python fuck_data_brokers.py find
 
 | 居住地 | 電郵草稿 | 表單指引 | 瀏覽器或電話操作 |
 | --- | ---: | ---: | ---: |
-| 中國大陸 | 12 | 9 | 1 |
-| 香港 | 4 | 6 | 1 |
+| 中國大陸 | 12 | 10 | 1 |
+| 香港 | 4 | 7 | 1 |
 | 澳門 | 3 | 4 | 1 |
-| 臺灣 | 5 | 5 | 2 |
+| 臺灣 | 5 | 6 | 2 |
+
+中國大陸使用者可透過 Coresignal 表格申請移除本人的職業檔案。香港和臺灣使用者可使用 The Trade Desk 的隱私申請表。請在服務商的官方網站完成驗證。
 
 * 在香港，可執行 `python fuck_data_brokers.py forms --match 鄧白氏` 申請退出行銷名單。在臺灣，可執行 `python fuck_data_brokers.py letters --match 鄧白氏`，依照[臺灣隱私權聲明](https://www.dnb.com.tw/Privacy-Policy)申請移除個人商業聯繫資料。
 * 如需覆核本人號碼，香港用戶可執行 `python fuck_data_brokers.py letters --match HKJunkCall --my-number`，臺灣用戶可執行 `python fuck_data_brokers.py letters --match Whoscall --my-number`。按提示輸入本人的 +852 或 +886 號碼。草稿和本機申請紀錄會保留該號碼。請勿輸入驗證碼或以電郵傳送證件。
