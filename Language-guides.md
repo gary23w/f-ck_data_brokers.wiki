@@ -21,11 +21,13 @@ Use the language you read most comfortably. Choose your actual place of residenc
 
 Choose **A** on the first menu page or run `python fuck_data_brokers.py optout-all` from the [extracted project](https://github.com/gary23w/f-ck_data_brokers/archive/refs/heads/main.zip). Use `--preview` to check destinations without saving. **S** sends the listed first emails and prepares forms. **D** saves drafts and forms only. Press **Enter** to cancel. Your name and email may be new to some recipients. Skip any you do not want before proceeding.
 
+This now works across **all setup locations**. Check the [coverage table](https://github.com/gary23w/f-ck_data_brokers/blob/main/docs/batch-coverage.md) or [broker sources](https://github.com/gary23w/f-ck_data_brokers/blob/main/docs/batch-sources.csv). For a broad European or US selection, enter your actual country or state to include local directories. For **Anywhere else**, the tool needs a country or territory it can match to published evidence.
+
 Only new HKJunkCall and Whoscall emails need your own number. Leave it blank to skip that provider. Open the local forms page to complete any verification, browser or phone steps. Scheduled sends leave the batch drafts alone.
 
 The [coverage table](https://github.com/gary23w/f-ck_data_brokers/blob/main/docs/regional-coverage.md) links to each provider's evidence. Mainland China has 21 tracked routes, Hong Kong 10, Macao 7 and Taiwan 10. Run `python fuck_data_brokers.py find` after setup to see each local command. Of the 16 previously manual options, eight now accept a request by email, five have a local form sheet, and three need a browser or a call from your own line. Complete any verification on the provider's own site. [Read the regional instructions](https://github.com/gary23w/f-ck_data_brokers/blob/main/docs/regional-opt-outs.md).
 
-For other locations, the standard list may include companies whose local coverage is unknown. Verify each one before you share a name or address. Use a general request if you are unsure which law applies. A guide in your language does not change the recipient list or translate the whole command-line program.
+The ordinary broker list and scheduled commands can still include companies whose local coverage is unknown. Use `optout-all` for the reviewed group. Verify each one before you share a name or address. Use a general request if you are unsure which law applies. A guide in your language does not change the recipient list or translate the whole command-line program.
 
 ## Help someone in another country
 
